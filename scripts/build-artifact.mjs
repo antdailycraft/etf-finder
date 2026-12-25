@@ -21,7 +21,8 @@ if (!markup) throw new Error('index.html에서 APP:START/APP:END 마커를 찾�
 // </script> 문자열이 데이터에 있으면 인라인 스크립트가 깨지므로 이스케이프
 const dataInline = dataRaw.replace(/</g, '\\u003c');
 
-const out = `<title>퇴직연금 안전자산 ETF</title>
+const out = `<link rel="canonical" href="https://etf.aidaon.com/">
+<title>퇴직연금 안전자산 ETF</title>
 <style>
 ${css}
 </style>
